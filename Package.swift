@@ -14,7 +14,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/admost/AMR-IOS-SDK.git", from: "1.5.84"),
-        .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", .exact("13.7.0"))
+        .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", .exact("13.7.1"))
     ],
     targets: [
         .target(
@@ -32,8 +32,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AMRAdapterApplovinLib",
-            url: "https://github.com/admost/AMR-IOS-ADAPTER-APPLOVIN/releases/download/13.7.0/AMRAdapterApplovin.xcframework.zip",
-            checksum: "bd56daa34d2af2b794678d4247f27c2663169882eba40b8635dee93fde0456bc"
+            url: "https://github.com/admost/AMR-IOS-ADAPTER-APPLOVIN/releases/download/13.7.1/AMRAdapterApplovin.xcframework.zip",
+            checksum: "07497f795b88bdce35ca6f38150e7165efaf10fec455e7f7da7ddf9ddbbc53b3"
         )
     ]
 )
